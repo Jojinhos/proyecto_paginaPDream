@@ -1,0 +1,137 @@
+@import url('https://googleapis.com');
+
+body{
+    margin:0;
+    font-family: "Open Sans", sans-serif;
+    display:grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+    "cabecera cabecera"
+    "anuncio anuncio"
+    "lista-area lista-area"
+    "contenido-p contenido-p"
+    "footer footer";
+}
+
+/*    H E A D E R   */
+header{
+    width: 100%;
+    background-color:#871661;
+    grid-area: cabecera;
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top:0;
+    z-index: 100;
+}
+.logo{
+    width: 300px;
+}
+.boton-log{
+    font-size: 22px;
+    border-radius:30px;
+    padding: 10px;
+    width: 4em;
+    background-color: #a1356c;
+    border: none;
+    color:white;
+}
+.boton-log:hover{
+    background-color: #ab3e75;
+}
+.area-der{
+   width: 20%;
+   text-align: center;
+}
+.area-centro{
+    width: 50%;
+}
+.area-centro input[type=text]{
+    width: 100%;
+    font-size: 20px;
+    padding: 4px;
+    border-radius: 20px;
+}
+.area-izq{
+    width:10% ;
+}
+
+/* CUERPO */
+
+.anuncio{
+    grid-area: anuncio ;
+    text-align: center;
+}
+.cartel-anuncio{
+    width: 119em;
+}
+
+/*  lista guia  */
+.lista-navegacion{
+    grid-area: lista-area;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.area-lista{
+    width: 30%;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    gap:30px;
+}
+.area-lista li{
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin:0;
+    padding: 2px;
+    border-radius: 20px;
+    background-color: white;
+    list-style: none;
+    box-shadow: 2px 2px 6px 1px #9e9d9d8c;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease; 
+}
+.area-lista li:hover{
+    transform: scale(1.1); 
+}
+
+
+.contenido-principal{
+    grid-area: contenido-p;
+    width:100%;
+    
+    justify-content: center;
+    display: flex;
+}
+.area-productos-1{
+    width:91em;
+    border: 1px solid green;
+    padding:8px;
+    
+}
+.producto-1{
+    width: 14em;
+    box-shadow: 5px 5px 5px 5px #7a79798c;
+    border-radius: 10px;
+    background-color: white;
+    padding: 1px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease; 
+}
+.producto-1:hover{
+    transform: scale(1.1); 
+}
+
+/* FOOTER*/
+.footer{
+    margin-top: 30px;
+    width: 100%;
+    min-height: 100px;
+    background-color: #53083a;
+    grid-area: footer;
+}
