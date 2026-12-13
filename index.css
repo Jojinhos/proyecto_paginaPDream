@@ -111,7 +111,7 @@ header{
     width: 100%;
 }
 .area-lista{
-    width: 50%;
+    width: 60%;
     margin: 0;
     padding: 10px;
     display: flex;
@@ -144,33 +144,70 @@ header{
 
 .titulo-tema{
     padding-left: 10px;
-    color:#2d2c2d;
+    text-align: center;
+    color:#2d1d49;
 }
 
 /*  C A T E G O R I A */
 .area-productos-1{
     width:91em;
-   border:1px solid red;
     padding:8px;
     display: flex;
     gap:20px;
     margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+}
+.tarjeta-categoria{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #240b5c 0%, #140538 100%);
+    border: 2px solid #4a1e7a;
+    border-radius: 16px;
+    padding: 24px;
+    min-height: 190px;
+    text-align: left;
+    text-decoration: none;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(26, 8, 69, 0.2);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    
+}
+.tarjeta-categoria:hover,
+.tarjeta-categoria.destacada {
+    transform: translateY(-5px);
+    border-color: #ffd429;
+    box-shadow: 0 12px 25px rgba(255, 212, 41, 0.25);
 }
 
 .producto-1{
-    width: 14em;
-    box-shadow: 5px 5px 5px 5px #7a79798c;
-    border-radius: 10px;
-    background-color: white;
-    
-    padding: 1px;
-    cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.2s ease; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    z-index: 1;
 }
-.producto-1:hover{
-    transform: scale(1.1); 
+.producto-1 h3{
+    margin: 0;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    font-weight: 700;
 }
-
+.linea-amarilla{
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: #ffd429;
+    margin: 10px 0 auto 0; 
+    border-radius: 2px;
+}
+.producto-1 p{
+    margin: 25px 0 0 0;
+    font-size: 0.95rem;
+    color: #e0d8f0;
+}
 /* N O V E D A D  */
 
 
