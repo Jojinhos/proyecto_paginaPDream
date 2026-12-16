@@ -45,11 +45,12 @@ header{
     z-index: 100;
 }
 .area-der{
-   width: 17%;
+    width: 17%;
+    flex-shrink: 0;
    text-align: center;
 }
 .logo{
-    width: 75%;
+    width: 16em;
 }
 .boton-log{
     font-size: 18px;
@@ -66,29 +67,44 @@ header{
 }
 
 .boton-menu{
+    font-size: 17px;
     cursor: pointer;
-    border-radius: 40px;
-    width: 40px;
-    height: 40px;
+    border-radius: 100%;
+    padding: 10px;
 }
 .area-centro{
+    width: 40%;
     display: flex;
-    justify-content: space-between;
-    width: 50%;
+    align-items: center;
+    gap:12px;
+    flex:1;
+    max-width: 680px;
+    
+}
+.buscador-caja{
+    position: relative;
+    display: flex;
+    align-items: center;
 }
 .area-centro input[type=text]{
     width: 42em;
     font-size: 20px;
-    padding: 4px;
+    padding: 10px 40px 10px 16px;
     border-radius: 20px;
 }
 
+.icon-lupa{
+    position: absolute;
+    right: 14px;
+    font-size: 25px;
+}
 
 .area-izq{
+    width: 30%;
     display: flex;
     justify-content: center;
     gap: 10px;
-    width:26% ;
+    flex-shrink: 0;
 }
 
 /* CUERPO */
@@ -124,7 +140,7 @@ header{
     margin:0;
     padding: 2px;
     border-radius: 20px;
-    color: black;
+    color: #12012f;
     background-color: #ffd429;
     list-style: none;
    
@@ -213,10 +229,24 @@ header{
 
 
 /* FOOTER*/
+
 .footer{
     margin-top: 30px;
     width: 100%;
     min-height: 100px;
     background-color: #201b1e;
     grid-area: footer;
+    display: flex;
+    justify-content: space-between;
 }
+
+.fot-izq{
+
+}
+.fot-mid{
+
+}
+.fot-der{
+
+}
+

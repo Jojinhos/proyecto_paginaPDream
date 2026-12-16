@@ -5,6 +5,7 @@
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>PDream</title>
     <link rel='stylesheet' href='index.css'>
+    <script src="./JS/boton.js" defer></script> 
 </head>
 <body>
     <header>
@@ -12,14 +13,31 @@
             <a href="index.html"><img class="logo" src="MEDIA/logo-b.png" value="logo"></a>
         </div>
         <div class="area-centro">
-            <button class="boton-menu">☰</button>
-            <input type="text">
+            <button type="button" class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-lateral">☰</button>
+            <div class="buscador-caja">
+                <input type="text" aria-" placeholder="Buscar...">
+                <spam class="icon-lupa">🔍</spam>
+            </div>
+            
         </div>
         <div class="area-izq">
             <button class="boton-log" >Login</button>
             <button class="boton-log" >Carrito</button>
         </div>
     </header>
+    <!-- Menu y fondo -->
+
+    <div class="fondo-oscuro" id="fondo-oscuro"></div>
+
+    <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+        <button type="button" class="cerrar-menu" id="cerrar-menu"aria-label="Cerrar menú" >X</button>
+        <nav class="opciones-menu-izquierda">
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+        </nav>
+    </aside>
 
     <div class="anuncio">
         <img class="cartel-anuncio" src="MEDIA/anuncio1.gif">
@@ -78,8 +96,17 @@
 
         </section>
     </main>
+    <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ]-->
     <footer class="footer">
+        <div class="fot-izq">
 
+        </div>
+        <div class="fot-mid">
+
+        </div>
+        <div class="fot-der">
+
+        </div>
     </footer>
 </body>
 </html>
