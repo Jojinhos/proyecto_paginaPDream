@@ -22,6 +22,7 @@ header{
     width: 16em;
 }
 .boton-log{
+    text-align: center;
     font-size: 18px;
     border-radius:30px;
     padding: 10px;
