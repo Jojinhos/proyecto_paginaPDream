@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    
+    <link rel="stylesheet" href="../CSS/general.css">
+    <link rel='stylesheet' href='../CSS/header.css'>
+    <link rel='stylesheet' href='../CSS/footer.css'>
+    <link rel='stylesheet' href='../CSS/Carrito.css'>
+
+    <link rel="stylesheet" href="../CSS/menu.css">
+    <script src="../JS/boton.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="area-der">
+            <a href="../index.html"><img class="logo" src="../MEDIA/logo-b.png" alt="logo"></a>
+        </div>
+        <div class="area-centro">
+            <button type="button" class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-lateral">☰</button>
+            <div class="buscador-caja">
+                <input type="text" aria-label="Buscar productos" placeholder="Buscar...">
+                <span class="icon-lupa" aria-hidden="true">🔍</span>
+            </div>
+            
+        </div>
+        <div class="area-izq">
+            <a href="Login.html" class="boton-log">Login</a>
+            <a href="Carrito.html" class="boton-log">Carrito</a>
+        </div>
+    </header>
+    <!-- Menu y fondo -->
+
+    <div class="fondo-oscuro" id="fondo-oscuro"></div>
+
+    <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+        <button type="button" class="cerrar-menu" id="cerrar-menu" aria-label="Cerrar menú" >X</button>
+        <nav class="enlaces-laterales">
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+            <a href="#categoria">Categoria</a>
+        </nav>
+    </aside>
+    <main class="contenido-principal contenido-carrito">
+        <section class="seccion-carrito">
+            <div class="tarjeta-carrito-vacio">
+                <span class="icono-carrito-vacio" aria-hidden="true">🛒</span>
+                <h1 class="titulo-carrito">Tu carrito está vacío</h1>
+                <span class="linea-amarilla"></span>
+                <p class="subtitulo-carrito">Todavía no has añadido ningún producto de <strong>PDream</strong>. Explora nuestras categorías y encuentra tu próximo setup.</p>
+                <a href="../index.html#categoria" class="boton-explorar-carrito">Explorar categorías</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ] -->
+    <footer class="footer">
+        <div class="fot-izq">
+            <h3 class="fot-titulo">PDream</h3>
+            <span class="linea-amarilla"></span>
+            <p class="fot-texto">Hardware gaming, periféricos esports y consolas de última generación con montaje cuidado y envío rápido.</p>
+        </div>
+
+        <div class="fot-mid">
+            <h3 class="fot-titulo">Navegación</h3>
+            <span class="linea-amarilla"></span>
+            <ul class="fot-enlaces">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../index.html#categoria">Categorías</a></li>
+                <li><a href="../index.html#novedades">Novedades</a></li>
+                <li><a href="../index.html#resenas">Reseñas</a></li>
+                <li><a href="../index.html#sobre-nosotros">Sobre Nosotros</a></li>
+            </ul>
+        </div>
+
+        <div class="fot-der">
+            <h3 class="fot-titulo">Validación y legal</h3>
+            <span class="linea-amarilla"></span>
+            <p class="fot-texto">© 2026 PDream. Todos los derechos reservados.</p>
+            <p class="sello-w3c-wrap">
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img class="sello-w3c-img"
+                        src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                        alt="¡CSS Válido!">
+                </a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

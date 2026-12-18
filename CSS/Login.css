@@ -1,0 +1,128 @@
+.fondo-login{
+    background-color:#e8dfffc0;
+}
+.contenido-login {
+    grid-column: 1 / -1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.seccion-login {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 65vh;
+    padding: 40px 20px;
+    margin: auto;
+}
+
+.tarjeta-login {
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 32px;
+    background-color: #1a0845;
+    border: 1px solid rgba(255, 212, 41, 0.45);
+    border-radius: 14px;
+    color: #ffffff;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.titulo-login {
+    margin: 0;
+    font-size: 1.7rem;
+    color: #ffd429;
+}
+
+.subtitulo-login {
+    margin: 0 0 6px 0;
+    font-size: 0.92rem;
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-formulario label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.campo-formulario input {
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo-formulario input:focus {
+    border-color: #ffd429;
+}
+
+.opciones-login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+}
+
+.recordar-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.enlace-recuperar,
+.enlace-registro {
+    color: #ffd429;
+    text-decoration: none;
+}
+
+.enlace-recuperar:hover,
+.enlace-registro:hover {
+    text-decoration: underline;
+}
+
+.boton-enviar-login {
+    margin-top: 4px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background-color: #a1356c;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-enviar-login:hover {
+    background-color: #ab3e75;
+    transform: translateY(-1px);
+}
+
+.pie-login {
+    margin: 6px 0 0 0;
+    text-align: center;
+    font-size: 0.9rem;
+}

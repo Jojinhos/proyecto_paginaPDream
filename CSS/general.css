@@ -21,9 +21,9 @@ body{
     
     grid-template-rows: auto 1fr auto;
     grid-template-areas: 
-    "cabecera cabecera"
-    "anuncio anuncio"
-    "lista-area lista-area"
-    "contenido-p contenido-p"
-    "footer footer";
+    "cabecera cabecera cabecera"
+    "anuncio anuncio anuncio"
+    "lista-area lista-area lista-area"
+    "contenido-p  contenido-p contenido-p"
+    "footer footer footer";
 }

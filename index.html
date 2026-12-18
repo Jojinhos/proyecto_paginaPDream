@@ -9,6 +9,7 @@
     <link rel='stylesheet' href='CSS/header.css'>
     <link rel='stylesheet' href='CSS/footer.css'>
     
+    <link rel="stylesheet" href="CSS/menu.css">
     <script src="./JS/boton.js" defer></script> 
 </head>
 <body>
@@ -25,8 +26,8 @@
             
         </div>
         <div class="area-izq">
-            <button class="boton-log" >Login</button>
-            <button class="boton-log" >Carrito</button>
+            <a href="HTML/Login.html" class="boton-log">Login</a>
+            <a href="HTML/Carrito.html" class="boton-log">Carrito</a>
         </div>
     </header>
     <!-- Menu y fondo -->
@@ -175,6 +176,7 @@
         </section>
     </main>
     <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ] -->
+    <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ] -->
     <footer class="footer">
         <div class="fot-izq">
             <h3 class="fot-titulo">PDream</h3>
@@ -189,7 +191,7 @@
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="#categoria">Categorías</a></li>
                 <li><a href="#novedades">Novedades</a></li>
-                <li><a href="#reseña">Reseñas</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
                 <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
             </ul>
         </div>
@@ -198,14 +200,13 @@
             <h3 class="fot-titulo">Validación y legal</h3>
             <span class="linea-amarilla"></span>
             <p class="fot-texto">© 2026 PDream. Todos los derechos reservados.</p>
-            <a class="sello-w3c"
-               href="https://validator.w3.org/"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Validado por W3C Markup Validation Service">
-                <span class="sello-w3c-badge">W3C</span>
-                <span class="sello-w3c-texto">HTML5 / CSS3 Validated</span>
-            </a>
+            <p class="sello-w3c-wrap">
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                    <img class="sello-w3c-img"
+                        src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                        alt="¡CSS Válido!">
+                </a>
+            </p>
         </div>
     </footer>
 </body>
