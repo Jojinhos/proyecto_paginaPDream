@@ -1,0 +1,94 @@
+/* FOOTER*/
+
+
+.footer {
+    grid-area: footer;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    background-color: #1a0845;
+    color: #ffffff;
+    padding: 36px 32px;
+    border-top: 2px solid rgba(255, 212, 41, 0.35);
+}
+
+.fot-izq,
+.fot-mid,
+.fot-der {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fot-titulo {
+    margin: 0;
+    font-size: 1.05rem;
+    color: #ffd429;
+}
+
+.fot-texto {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.fot-enlaces {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fot-enlaces a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.92rem;
+    transition: color 0.2s ease;
+}
+
+.fot-enlaces a:hover {
+    color: #ffd429;
+}
+
+.sello-w3c {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: 6px;
+    text-decoration: none;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #ffd429;
+    transition: transform 0.2s ease;
+}
+
+.sello-w3c:hover {
+    transform: translateY(-2px);
+}
+
+.sello-w3c-badge {
+    background-color: #ffd429;
+    color: #1a0845;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 5px 9px;
+}
+
+.sello-w3c-texto {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        padding: 28px 20px;
+    }
+}

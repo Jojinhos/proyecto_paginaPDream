@@ -4,7 +4,11 @@
     <meta charset='utf-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>PDream</title>
+    <link rel="stylesheet" href="CSS/general.css">
     <link rel='stylesheet' href='index.css'>
+    <link rel='stylesheet' href='CSS/header.css'>
+    <link rel='stylesheet' href='CSS/footer.css'>
+    
     <script src="./JS/boton.js" defer></script> 
 </head>
 <body>
@@ -15,8 +19,8 @@
         <div class="area-centro">
             <button type="button" class="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-lateral">☰</button>
             <div class="buscador-caja">
-                <input type="text" aria-" placeholder="Buscar...">
-                <spam class="icon-lupa">🔍</spam>
+                <input type="text" aria-label="Buscar productos" placeholder="Buscar...">
+                <span class="icon-lupa" aria-hidden="true">🔍</span>
             </div>
             
         </div>
@@ -30,8 +34,8 @@
     <div class="fondo-oscuro" id="fondo-oscuro"></div>
 
     <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
-        <button type="button" class="cerrar-menu" id="cerrar-menu"aria-label="Cerrar menú" >X</button>
-        <nav class="opciones-menu-izquierda">
+        <button type="button" class="cerrar-menu" id="cerrar-menu" aria-label="Cerrar menú" >X</button>
+        <nav class="enlaces-laterales">
             <a href="#categoria">Categoria</a>
             <a href="#categoria">Categoria</a>
             <a href="#categoria">Categoria</a>
@@ -47,13 +51,12 @@
         <ul class="area-lista">
             <li><a href="#categoria">Categoria</a></li>
             <li><a href="#novedades">Novedades</a></li>
-            <li><a href="">Novedades</a></li>
-            <li><a href="">Reseñas</a></li>
-            <li><a href="HTML/SobreNosotros.html">sobre Nosotros</a></li>
+            <li><a href="#reseña">Reseñas</a></li>
+            <li><a href="#sobre-nosotros">sobre Nosotros</a></li>
         </ul>
     </nav>
     <main class="contenido-principal">
-        <h1 class="titulo-tema">Categorias</h1>
+        <h1 class="titulo-tema animacion-destacada">Categorias</h1>
         <section class="area-productos-1" id="categoria">
             <a href="" class="tarjeta-categoria">
                 <article class="producto-1">
@@ -92,20 +95,121 @@
             
         </section>
         <h1 class="titulo-tema">Novedades</h1>
-        <section id="novedades">
+        <section id="novedades" class="seccion-novedades">
+            <div class="novedades-texto">
+                <h3>NUEVA COLECCIÓN GAMING 2026</h3>
+                <span class="linea-amarilla"></span>
+                <p>Descubre los últimos lanzamientos en hardware, periféricos de alto rendimiento y configuraciones listas para competir al máximo nivel.</p>
+            </div>
+            <div class="novedades-video">
+                <video class="video-novedades" controls preload="metadata" poster="MEDIA/logo-b.png">
+                    <source src="MEDIA/promo-pdream.mp4" type="video/mp4">
+                    <source src="MEDIA/promo-pdream.webm" type="video/webm">
+                    Tu navegador no soporta la reproducción de vídeo HTML5.
+                </video>
+            </div>
+        </section>
+        <h2 class="titulo-tema">Reseñas</h2>
+        <section id="reseña" class="seccion-resenas">
+            <article class="tarjeta-resena">
+                <div class="resena-cabecera">
+                    <h3>Carlos M.</h3>
+                    <span class="valoracion-resena" aria-label="5 de 5 estrellas">★★★★★</span>
+                </div>
+                <p class="producto-resena">PC Gamer Vortex Pro</p>
+                <span class="linea-amarilla"></span>
+                <p class="texto-resena">"Llegó en 24 horas, súper silencioso y rinde perfecto en competitivos. El montaje está impecable."</p>
+            </article>
 
+            <article class="tarjeta-resena">
+                <div class="resena-cabecera">
+                    <h3>Lucía R.</h3>
+                    <span class="valoracion-resena" aria-label="5 de 5 estrellas">★★★★★</span>
+                </div>
+                <p class="producto-resena">Teclado Mecánico Esports 60%</p>
+                <span class="linea-amarilla"></span>
+                <p class="texto-resena">"Muy buena respuesta de las teclas y un acabado sólido. Ideal para escritorio compacto."</p>
+            </article>
+
+            <article class="tarjeta-resena">
+                <div class="resena-cabecera">
+                    <h3>Diego T.</h3>
+                    <span class="valoracion-resena" aria-label="4 de 5 estrellas">★★★★☆</span>
+                </div>
+                <p class="producto-resena">Consola Edición Limitada</p>
+                <span class="linea-amarilla"></span>
+                <p class="texto-resena">"Todo tal como se describe y con seguimiento claro del envío. Repetiré en próximas ofertas."</p>
+            </article>
+        </section>
+        <h2 class="titulo-tema">Sobre Nosotros</h2>
+        <section id="sobre-nosotros" class="seccion-nosotros">
+            <article class="tarjeta-nosotros">
+                <h3>Nuestra Historia</h3>
+                <span class="linea-amarilla"></span>
+                <p><strong>PDream</strong> nace con la idea de acercar el hardware de alto rendimiento, los periféricos competitivos y las consolas de última generación a cualquier jugador o entusiasta de la tecnología, con asesoramiento honesto y precios claros.</p>
+            </article>
+
+            <div class="grid-valores">
+                <article class="tarjeta-nosotros">
+                    <h3>Calidad Seleccionada</h3>
+                    <span class="linea-amarilla"></span>
+                    <p>Probamos y filtramos cada componente para garantizar equipos equilibrados, silenciosos y listos para rendir desde el primer minuto.</p>
+                </article>
+
+                <article class="tarjeta-nosotros">
+                    <h3>Envío Rápido y Seguro</h3>
+                    <span class="linea-amarilla"></span>
+                    <p>Embalaje reforzado para equipos montados y entregas en 24/48 horas con seguimiento directo.</p>
+                </article>
+
+                <article class="tarjeta-nosotros">
+                    <h3>Soporte Especializado</h3>
+                    <span class="linea-amarilla"></span>
+                    <p>Te ayudamos a elegir tu configuración ideal según tu presupuesto y tus juegos favoritos, sin tecnicismos innecesarios.</p>
+                </article>
+            </div>
+            <div class="bloque-audio-nosotros">
+        <p class="texto-audio">🎵Acompaña tu navegacion con esta obra de arte:</p>
+        <audio class="reproductor-epico" controls preload="metadata">
+            <source src="MEDIA/Hedgehog's Dilemma _ Neon Genesis Evangelion .mp3" type="audio/mpeg">
+            <source src="MEDIA/Hedgehog's Dilemma _ Neon Genesis Evangelion .ogg" type="audio/ogg">
+            Tu navegador no soporta el elemento de audio HTML5.
+        </audio>
+    </div>
         </section>
     </main>
-    <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ]-->
+    <!-- [ESTE FOOTER ESTARA EN TODAS LAS PAGINAS ] -->
     <footer class="footer">
         <div class="fot-izq">
-
+            <h3 class="fot-titulo">PDream</h3>
+            <span class="linea-amarilla"></span>
+            <p class="fot-texto">Hardware gaming, periféricos esports y consolas de última generación con montaje cuidado y envío rápido.</p>
         </div>
+
         <div class="fot-mid">
-
+            <h3 class="fot-titulo">Navegación</h3>
+            <span class="linea-amarilla"></span>
+            <ul class="fot-enlaces">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#categoria">Categorías</a></li>
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#reseña">Reseñas</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+            </ul>
         </div>
-        <div class="fot-der">
 
+        <div class="fot-der">
+            <h3 class="fot-titulo">Validación y legal</h3>
+            <span class="linea-amarilla"></span>
+            <p class="fot-texto">© 2026 PDream. Todos los derechos reservados.</p>
+            <a class="sello-w3c"
+               href="https://validator.w3.org/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Validado por W3C Markup Validation Service">
+                <span class="sello-w3c-badge">W3C</span>
+                <span class="sello-w3c-texto">HTML5 / CSS3 Validated</span>
+            </a>
         </div>
     </footer>
 </body>

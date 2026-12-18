@@ -1,0 +1,29 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#novedades,
+#productos,
+#footer {
+    scroll-margin-top: 95px;
+}
+
+
+a{
+    text-decoration: none;
+    color:black;
+}
+body{
+    margin:0;
+    font-family: "Open Sans", sans-serif;
+    display:grid;
+   
+    
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+    "cabecera cabecera"
+    "anuncio anuncio"
+    "lista-area lista-area"
+    "contenido-p contenido-p"
+    "footer footer";
+}
