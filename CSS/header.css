@@ -27,13 +27,14 @@ header{
     border-radius:30px;
     padding: 10px;
     width: 4em;
-    background-color: #a1356c;
-    border: none;
-    color:white;
+    background-color:#1a0845;
+    border: 1px solid rgba(255, 212, 41, 0.45);
+    color: #ffd429;
+    
     cursor: pointer;
 }
 .boton-log:hover{
-    background-color: #ab3e75;
+    background-color: #250c61;
 }
 
 .boton-menu{
