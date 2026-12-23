@@ -171,6 +171,25 @@
     border: 2px solid #ffd429;
     display: block;
 }
+/*  adsada */
+.modal-pdream {
+    border: 2px solid #ffd429;
+    border-radius: 12px;
+    background: #1a0845;
+    color: #fff;
+    padding: 0;
+    max-width: 460px;
+}
+
+.modal-pdream.abierto {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.modal-pdream__contenido {
+    padding: 1.5rem;
+    position: relative;
+}
 
 /* Adaptación para pantallas pequeñas */
 @media (max-width: 768px) {

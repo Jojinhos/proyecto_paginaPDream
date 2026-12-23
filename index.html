@@ -10,7 +10,7 @@
     <link rel='stylesheet' href='CSS/footer.css'>
     
     <link rel="stylesheet" href="CSS/menu.css">
-    <script src="./JS/boton.js" defer></script> 
+    <script src="./JS/app.js" defer></script> 
 </head>
 <body>
     <header>
@@ -97,6 +97,7 @@
                 <h1>NUEVA COLECCIÓN GAMING 2026</h1>
                 <span class="linea-amarilla"></span>
                 <p>Descubre los últimos lanzamientos en hardware, periféricos de alto rendimiento y configuraciones listas para competir al máximo nivel.</p>
+                <button type="button" class="boton-log" data-abrir-modal>Ver oferta Purple Day</button>
             </div>
             <div class="novedades-video">
                 <video class="video-novedades" controls preload="metadata" poster="MEDIA/logo-b.png">
@@ -105,7 +106,17 @@
                     Tu navegador no soporta la reproducción de vídeo HTML5.
                 </video>
             </div>
+            
+            
         </section>
+            <dialog id="modal-pdream" class="modal-pdream">
+                <div class="modal-pdream__contenido">
+                    <button type="button" class="modal-pdream__cerrar" id="cerrar-modal" aria-label="Cerrar ventana">✕</button>
+                    <h2>Oferta Purple Day</h2>
+                    <p>Equipos montados y periféricos seleccionados con envío 24/48 h y montaje revisado.</p>
+                    <a href="HTML/Carrito.html" class="boton-log">Ir al carrito</a>
+                </div>
+            </dialog>
         <h2 class="titulo-tema animacion-destacada">Reseñas</h2>
         <section id="reseña" class="seccion-resenas">
             <article class="tarjeta-resena">

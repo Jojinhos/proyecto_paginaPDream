@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="../CSS/Login.css">
 
     <link rel="stylesheet" href="../CSS/menu.css">
+
     <script src="../JS/boton.js" defer></script>
+    <script src="../JS/app.js" defer></script>
 </head>
 <body class="fondo-login">
     <header>
@@ -31,12 +33,26 @@
                 <form class="formulario-login" action="#" method="post">
                     <div class="campo-formulario">
                         <label for="correo-login">Correo electrónico</label>
-                        <input type="email" id="correo-login" name="correo" placeholder="usuario@pdream.com" required>
+                        <input 
+                            type="email" 
+                            id="correo-login" 
+                            name="correo" 
+                            placeholder="usuario@pdream.com" 
+                            required
+                        >
+                        <span class="mensaje-error" data-error-for="correo-login" aria live="polite"></span>
                     </div>
 
                     <div class="campo-formulario">
                         <label for="clave-login">Contraseña</label>
-                        <input type="password" id="clave-login" name="clave" placeholder="••••••••" required>
+                        <input 
+                            type="password" 
+                            id="clave-login" 
+                            name="clave" 
+                            placeholder="••••••••" 
+                            required
+                        >
+                        <span class="mensaje-error" data-error-for="clave-login" aria live="polite"></span>
                     </div>
 
                     <div class="opciones-login">
@@ -47,6 +63,7 @@
                     </div>
 
                     <button type="submit" class="boton-enviar-login">Entrar</button>
+                    <p class="form-status" data-form-status aria-live="polite"></p>
                 </form>
 
                 <p class="pie-login">¿Aún no tienes cuenta? <a href="#" class="enlace-registro">Regístrate aquí</a></p>

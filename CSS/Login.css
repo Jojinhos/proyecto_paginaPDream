@@ -65,8 +65,8 @@
 .campo-formulario input {
     padding: 11px 14px;
     border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid #ffffff40;
+    background-color: #ffffff14;
     color: #ffffff;
     font-size: 0.95rem;
     outline: none;
@@ -76,6 +76,26 @@
 .campo-formulario input:focus {
     border-color: #ffd429;
 }
+/* ERROR */
+.campo-formulario input.is-invalid {
+    outline: 2px solid #ff5c77;
+    border-color: #ff5c77;
+}
+
+.mensaje-error {
+    display: block;
+    min-height: 1.1rem;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: #ffd429;
+}
+
+.form-status {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #ffd429;
+}
+
 
 .opciones-login {
     display: flex;
